@@ -1,0 +1,565 @@
+{
+  "heading": "Equivalent Fractions",
+  "topics": [
+    {
+      "heading": "Equivalent Fractions",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "Use the models to complete the equivalent fraction sentence.",
+          "inputBox": {
+            "row1": [
+              {
+                "num": "",
+                "operator": ""
+              },
+              {
+                "dem": "8",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/1.png",
+                "operator": ""
+              }
+            ],
+            "row2": [
+              {
+                "num": "2",
+                "operator": ""
+              },
+              {
+                "dem": "4",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/2.png",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "4"
+          ]
+        },
+        {
+          "questionNo": 2,
+          "question": "Mia finds a small panel with shining numbers: Use the models to complete the equivalent fraction sentence.",
+          "inputBox": {
+            "row1": [
+              {
+                "num": "",
+                "operator": ""
+              },
+              {
+                "dem": "4",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/3.png",
+                "operator": ""
+              }
+            ],
+            "row2": [
+              {
+                "num": "2",
+                "operator": ""
+              },
+              {
+                "dem": "8",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/4.png",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "1"
+          ]
+        },
+        {
+          "questionNo": 3,
+          "question": "Aria spots a riddle etched on the lock: Use the models to complete the equivalent fraction sentence.",
+          "inputBox": {
+            "row1": [
+              {
+                "num": "",
+                "operator": ""
+              },
+              {
+                "dem": "8",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/5.png",
+                "operator": ""
+              }
+            ],
+            "row2": [
+              {
+                "num": "3",
+                "operator": ""
+              },
+              {
+                "dem": "4",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/6.png",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "6"
+          ]
+        },
+        {
+          "questionNo": 4,
+          "question": "Another number puzzle appears under a secret button: Use the models to complete the equivalent fraction sentence. ",
+          "inputBox": {
+            "row1": [
+              {
+                "num": "1",
+                "operator": ""
+              },
+              {
+                "dem": "3",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/7.png",
+                "operator": ""
+              }
+            ],
+            "row2": [
+              {
+                "num": "",
+                "operator": ""
+              },
+              {
+                "dem": "6",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/8.png",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "2"
+          ]
+        },
+        {
+          "questionNo": 5,
+          "question": "A faint glow reveals a question on the chest’s side: Use the models to complete the equivalent fraction sentence. ",
+          "inputBox": {
+            "row1": [
+              {
+                "num": "2",
+                "operator": ""
+              },
+              {
+                "dem": "3",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/9.png",
+                "operator": ""
+              }
+            ],
+            "row2": [
+              {
+                "num": "",
+                "operator": ""
+              },
+              {
+                "dem": "6",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/10.png",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "4"
+          ]
+        },
+        {
+          "questionNo": 6,
+          "question": "A hidden message appears as they touch a symbol: Use the models to complete the equivalent fraction sentence.",
+          "inputBox": {
+            "row1": [
+              {
+                "num": "1",
+                "operator": ""
+              },
+              {
+                "dem": "2",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/11.png",
+                "operator": ""
+              }
+            ],
+            "row2": [
+              {
+                "num": "",
+                "operator": ""
+              },
+              {
+                "dem": "8",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/12.png",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "4"
+          ]
+        },
+        {
+          "questionNo": 7,
+          "question": "Numbers shine brightly around the lock’s edge: Use the models to complete the equivalent fraction sentence.",
+          "inputBox": {
+            "row1": [
+              {
+                "num": "3",
+                "operator": ""
+              },
+              {
+                "dem": "",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/13.png",
+                "operator": ""
+              }
+            ],
+            "row2": [
+              {
+                "num": "1",
+                "operator": ""
+              },
+              {
+                "dem": "2",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/14.png",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "6"
+          ]
+        },
+        {
+          "questionNo": 8,
+          "question": "A secret compartment opens to show this clue: Use the models to complete the equivalent fraction sentence. ",
+          "inputBox": {
+            "row1": [
+              {
+                "num": "",
+                "operator": ""
+              },
+              {
+                "dem": "12",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/15.png",
+                "operator": ""
+              }
+            ],
+            "row2": [
+              {
+                "num": "2",
+                "operator": ""
+              },
+              {
+                "dem": "3",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/16.png",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "8"
+          ]
+        },
+        {
+          "questionNo": 9,
+          "question": "Mia’s flashlight reveals numbers glowing inside a groove:",
+          "inputBox": {
+            "row1": [
+              {
+                "num": "1",
+                "operator": ""
+              },
+              {
+                "dem": "7",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/17.png",
+                "operator": ""
+              }
+            ],
+            "row2": [
+              {
+                "num": "",
+                "operator": ""
+              },
+              {
+                "dem": "70",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/18.png",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "10"
+          ]
+        },
+        {
+          "questionNo": 10,
+          "question": "Aria notices a pattern of numbers flashing on the chest: Type the missing number to complete the equivalent fraction.",
+          "inputBox": {
+            "row1": [
+              {
+                "num": "1",
+                "operator": ""
+              },
+              {
+                "dem": "2",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/19.png",
+                "operator": ""
+              }
+            ],
+            "row2": [
+              {
+                "num": "",
+                "operator": ""
+              },
+              {
+                "dem": "10",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/20.png",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "5"
+          ]
+        },
+        {
+          "questionNo": 11,
+          "question": "A tiny screen lights up with a number puzzle: Type the missing number to complete the equivalent fraction.",
+          "inputBox": {
+            "row1": [
+              {
+                "num": "1",
+                "operator": ""
+              },
+              {
+                "dem": "9",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/21.png",
+                "operator": ""
+              }
+            ],
+            "row2": [
+              {
+                "num": "5",
+                "operator": ""
+              },
+              {
+                "dem": "",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/22.png",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "45"
+          ]
+        },
+        {
+          "questionNo": 12,
+          "question": "A whispering voice asks them to solve this: Type the missing number to complete the equivalent fraction.",
+          "inputBox": {
+            "row1": [
+              {
+                "num": "1",
+                "operator": ""
+              },
+              {
+                "dem": "9",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/23.png",
+                "operator": ""
+              }
+            ],
+            "row2": [
+              {
+                "num": "2",
+                "operator": ""
+              },
+              {
+                "dem": "",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/24.png",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "18"
+          ]
+        },
+        {
+          "questionNo": 13,
+          "question": "The lock hums as they read this question:",
+          "inputBox": {
+            "row1": [
+              {
+                "num": "1",
+                "operator": ""
+              },
+              {
+                "dem": "10",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/25.png",
+                "operator": ""
+              }
+            ],
+            "row2": [
+              {
+                "num": "6",
+                "operator": ""
+              },
+              {
+                "dem": "",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/26.png",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "60"
+          ]
+        },
+        {
+          "questionNo": 14,
+          "question": "The lock hums as they read this question: Type the missing number to complete the equivalent fraction.",
+          "inputBox": {
+            "row1": [
+              {
+                "num": "1",
+                "operator": ""
+              },
+              {
+                "dem": "6",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/27.png",
+                "operator": ""
+              }
+            ],
+            "row2": [
+              {
+                "num": "",
+                "operator": ""
+              },
+              {
+                "dem": "18",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/28.png",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "3"
+          ]
+        },
+        {
+          "questionNo": 15,
+          "question": "Before the chest can open, this last puzzle must be solved: Type the missing number to complete the equivalent fraction.",
+          "inputBox": {
+            "row1": [
+              {
+                "num": "1",
+                "operator": ""
+              },
+              {
+                "dem": "3",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/29.png",
+                "operator": ""
+              }
+            ],
+            "row2": [
+              {
+                "num": "10",
+                "operator": ""
+              },
+              {
+                "dem": "",
+                "operator": ""
+              },
+              {
+                "pic": "./assests/images/30.png",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "30"
+          ]
+        }
+      ]
+    }
+  ]
+}
